@@ -1,0 +1,28 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: WriteFreely Studio
+Label: WriteFreely Studio
+Suite: stable
+Codename: stable
+Architectures: amd64
+Components: main
+Description: Official WriteFreely Studio APT repository
+Date: Fri, 18 Dec 2026 15:52:49 +0000
+SHA256:
+ 6e984f9d35f49af5c4342096127eec8dc7708a96938e0391c3d0a20b084429b1 1720 main/binary-amd64/Packages
+ b77fc967b375ffed10505af7dbc007278830e0e50aa1025f910c909e7d25d7cb 679 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCgAdFiEEs1UhT9jMiAbnd4qaSuiB4CJ5TS8FAmslVtEACgkQSuiB4CJ5
+TS/bhQv/fGYI92q8Q7FzYgh6N4y5pYyh6QV/uz0Rtn4cLzFoGQJ6SV1Mqd2OXKKJ
+Yin6Cj/xxJ5g286/bzDCmoCiwPbk0E2EYuoaSpL+7NJyA66LN8SxidVZe1uyBIUy
+aakJsRUyAANLopyUgwxvb/GKpuI00b3ymLVGED4rcKgUIYZ5PxohuoEIWd0248OU
+dnXQFBfwb/yV0/N7wiZH1MtA15YOy5Ca9u0q+VknGbSYV+/pdMBRgdZxQXyjMmNk
+pmi9RuTg1ShsxaYKCJmjInF10VASdRGW7VY4mGoSDS70wsibn7Z6uXVjii9dLEcN
+1d64c77gQRNH55wpcarsaStiPx63mAWzDFDBE7ctX3O/v2bBnA1Ck/W4ifsjiW5o
+Z3dDPzf/KWUgnaU12IwoWq4gmShjwm+DR1Y7xeuSA4lJF3cuXEvzcnJ0yp/iFUu9
+Dpw6c3puOW1eq16dUgkAhLCmdUX666Gb1xqY42jnk2uotN2Snb7UjhdlOrsfozd1
+wSTrMN1A
+=RMHX
+-----END PGP SIGNATURE-----

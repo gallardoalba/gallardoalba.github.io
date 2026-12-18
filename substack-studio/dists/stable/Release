@@ -1,0 +1,11 @@
+Origin: WriteFreely Studio
+Label: WriteFreely Studio
+Suite: stable
+Codename: stable
+Architectures: amd64
+Components: main
+Description: Official WriteFreely Studio APT repository
+Date: Fri, 18 Dec 2026 15:52:49 +0000
+SHA256:
+ 6e984f9d35f49af5c4342096127eec8dc7708a96938e0391c3d0a20b084429b1 1720 main/binary-amd64/Packages
+ b77fc967b375ffed10505af7dbc007278830e0e50aa1025f910c909e7d25d7cb 679 main/binary-amd64/Packages.gz

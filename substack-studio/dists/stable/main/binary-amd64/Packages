@@ -1,0 +1,37 @@
+Package: writefreely-studio
+Version: 0.10.0
+Architecture: amd64
+Maintainer: gallardoalba <gallardoalba@users.noreply.github.com>
+Installed-Size: 281210
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Filename: pool/main/w/writefreely-studio/writefreely-studio_0.10.0_amd64.deb
+Size: 101699784
+MD5sum: 9ef741e46829746f5faa98df332dd1a5
+SHA1: ed78bcd8cfbc86166153e29e96c0057e98e5d24e
+SHA256: c398bf3bb93685f873c5fe16bea6b1e674efd99e76a3e80aef0eb641a1761412
+Section: editors
+Priority: optional
+Homepage: https://github.com/gallardoalba/substack-studio
+Description: Escribe y publica en WriteFreely sin abrir el navegador
+  Editor Markdown de escritorio con autoguardado local y publicación directa en tu blog de WriteFreely.
+License: MIT
+Vendor: gallardoalba <gallardoalba@users.noreply.github.com>
+
+Package: writefreely-studio
+Version: 0.9.6
+Architecture: amd64
+Maintainer: gallardoalba <gallardoalba@users.noreply.github.com>
+Installed-Size: 281207
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Filename: pool/main/w/writefreely-studio/writefreely-studio_0.9.6_amd64.deb
+Size: 101698824
+MD5sum: 1ec22a28bcc725a3a437ecb3f2a7d5e5
+SHA1: 1e8a399895d6dee2bc76c617f25c271ad07779df
+SHA256: b4ec48a6fb735836a6cf391a99f141600983614fd0e595174229c0e2967fc881
+Section: editors
+Priority: optional
+Homepage: https://github.com/gallardoalba/writefreely-studio
+Description: Escribe y publica en WriteFreely sin abrir el navegador
+  Editor Markdown de escritorio con autoguardado local y publicación directa en tu blog de WriteFreely.
+License: MIT
+Vendor: gallardoalba <gallardoalba@users.noreply.github.com>
